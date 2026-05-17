@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Exercise 2 - REETRANTLOCK/Exercise 2 - REETRANTLOCK.iml" filepath="$PROJECT_DIR$/Exercise 2 - REETRANTLOCK/Exercise 2 - REETRANTLOCK.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 3 - ReentrantReadWriteLock/Exercise 3 - ReentrantReadWriteLock.iml" filepath="$PROJECT_DIR$/Exercise 3 - ReentrantReadWriteLock/Exercise 3 - ReentrantReadWriteLock.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 4/Exercise 4.iml" filepath="$PROJECT_DIR$/Exercise 4/Exercise 4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MaxTask/MaxTask.iml" filepath="$PROJECT_DIR$/MaxTask/MaxTask.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RTP/RTP.iml" filepath="$PROJECT_DIR$/RTP/RTP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Real-time programming.iml" filepath="$PROJECT_DIR$/Real-time programming.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ReentrantReadWriteLock/ReentrantReadWriteLock.iml" filepath="$PROJECT_DIR$/ReentrantReadWriteLock/ReentrantReadWriteLock.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Week_6/Week_6/Week_6.iml" filepath="$PROJECT_DIR$/../Week_6/Week_6/Week_6.iml" />
+    </modules>
+  </component>
+</project>
